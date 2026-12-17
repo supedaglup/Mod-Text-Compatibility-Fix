@@ -1,0 +1,6 @@
+name=Mod Text Compatibility Fix
+id=SapphCookingCompat
+description=Replaces unreadable ContextMenu_ text from mods in right-click menus and food names.
+loadModAfter=\SapphCooking_B42
+modversion=0.3
+versionMin=42.20.0
